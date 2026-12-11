@@ -1,33 +1,105 @@
-HELP.md
+# ==========================================
+# 1. CREDENCIALES, ENTORNOS Y SECRETOS
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# Perfiles locales y sensibles de Spring Boot
+application-local.yml
+application-local.yaml
+application-local.properties
+application-secret.*
+application-secrets.*
+bootstrap-local.*
+
+# Certificados, Keystores y llaves privadas (JWT, SSL/TLS, mTLS)
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+*.keystore
+*.truststore
+
+# Credenciales de proveedores Cloud (AWS, GCP, Azure, Firebase)
+credentials.json
+*service-account*.json
+.aws/
+
+# Overrides locales de Docker Compose
+docker-compose.override.yml
+
+# ==========================================
+# 2. JAVA Y LOGS DE EJECUCIÓN
+# ==========================================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+logs/
+*.log
+
+# ==========================================
+# 3. MAVEN
+# ==========================================
 target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
 .mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# ==========================================
+# 4. GRADLE
+# ==========================================
+.gradle/
 build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+!gradle/wrapper/gradle-wrapper.jar
 
-### VS Code ###
+# ==========================================
+# 5. IDEs Y EDITORES
+# ==========================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
 .vscode/
+!.vscode/extensions.json
+
+# Eclipse / Spring Tool Suite (STS)
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# ==========================================
+# 6. SISTEMA OPERATIVO
+# ==========================================
+# Linux
+*~
+.directory
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
